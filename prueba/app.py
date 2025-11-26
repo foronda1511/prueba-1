@@ -176,7 +176,6 @@ def ver_ventas():
 
 def ver_libreria():
     for i, f in enumerate(libros):
-        print(f"{i}.{f}\n")
         print(f"{i+1}. {f['titulo']} | autor: {f['autor']} | categoria: {f['categoria']} | Precio: ${f['precio']} | cantidad: {f['cantidad']}")
 
 def top_venta():
